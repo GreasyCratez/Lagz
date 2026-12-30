@@ -1,0 +1,29 @@
+{
+  "name": "Lagz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Lagz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "LAGZ",
+  "knobs": [
+    { "parameter": 4, "label": "P1" },
+    { "parameter": 2, "label": "Clock" },
+    { "parameter": 6, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 10, "label": "Prog" },
+    { "parameter": 5, "label": "P2" },
+    { "parameter": 7, "label": "Loop" }
+  ],
+  "file32": "VST/lagz-arm32.so",
+  "file64": "VST/lagz-arm64.so",
+  "description": "Clocked grain, tapped and tape delay",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

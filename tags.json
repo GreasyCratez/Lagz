@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "lagz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["lo-fi", "granular", "tape", "pedal-style", "circuit-bent", "ambient"],
+  "clap": ["audio-effect", "delay", "granular", "stereo"],
+  "vst3": "Fx|Delay"
+}
